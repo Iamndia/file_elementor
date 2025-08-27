@@ -1,0 +1,19 @@
+Jika di wordpress Anda sudah terinstall plugin elementor sebelumnya,
+silahkan install dulu plugin "Easy Theme and Plugin Upgrades",
+link pluginnya: https://wordpress.org/plugins/easy-theme-and-plugin-upgrades/
+
+
+Silahkan upload elementor versi gratisannya (free v3.1.4) terlebih dahulu di wordpress Anda.
+Setelah itu baru versi yang berbayarnya (pro v3.2.0).
+
+
+Jika di wordpress kalian sudah terinstall elementor,
+JANGAN DIHAPUS tinggal upload ulang lagi saja versi elementor dari feritekno.com,
+pastikan sudah terinstall plugin "Easy Theme and Plugin Upgrades" ya!.
+
+Jika saat penginstallan versi gratisan, biasanya meminta update,
+jangan kalian update ya!, biarkan saja.
+Dilanjut lagi dengan menginstall versi berbayarnya (pro).
+--------------------------------------------
+
+*Copyright: https://www.feritekno.com/elementor-pro-gratis/
